@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.19.1](https://github.com/snowdreamtech/template/compare/v0.19.0...v0.19.1) (2026-12-29)
+
+
+### 🐛 Bug Fixes
+
+* **devcontainer:** use posix if statement in logging functions to avoid SC2015 ([076cb8c](https://github.com/snowdreamtech/template/commit/076cb8c8686969f93567963b89238c3c13d4fa97))
+
+
+### ♻️ Miscellaneous Chores
+
+* **deps:** bump dompurify in /docs in the all-dependencies group ([45aeda5](https://github.com/snowdreamtech/template/commit/45aeda5442d82ce78a029fca4e1aafec83d90b23))
+* **deps:** bump postcss in /docs in the all-dependencies group ([bbefbce](https://github.com/snowdreamtech/template/commit/bbefbcea5cd8adcc50f43efc140eda5e5f3a39ab))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([7f6e0ea](https://github.com/snowdreamtech/template/commit/7f6e0ea14d29f4ba21aa0dba9b2922ff30190334))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([b1536d5](https://github.com/snowdreamtech/template/commit/b1536d558b54f000fb99749c1e0dbece9deb889a))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([140f19f](https://github.com/snowdreamtech/template/commit/140f19f2b0600b6b37a98be6bdd557bf0f20166d))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([9c82837](https://github.com/snowdreamtech/template/commit/9c828372252d26877fc361fd2e93332e28c4bfc4))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([f09c8a6](https://github.com/snowdreamtech/template/commit/f09c8a61d800fa282c57d30ec28697e3f2ee9d9f))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([6b41b07](https://github.com/snowdreamtech/template/commit/6b41b078b24a0495f36f57d307722852f692d0c6))
+
 ## [0.19.0](https://github.com/snowdreamtech/template/compare/v0.18.1...v0.19.0) (2026-11-05)
 
 
