@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.19.2](https://github.com/snowdreamtech/template/compare/v0.19.1...v0.19.2) (2026-12-30)
+
+
+### ♻️ Miscellaneous Chores
+
+* **deps:** sync dependabot config and unirtm toolchain ([c0faafd](https://github.com/snowdreamtech/template/commit/c0faafd74102adc161e647d3ad15622d31501b3a))
+* **deps:** sync dependabot config and unirtm toolchain ([6feb16a](https://github.com/snowdreamtech/template/commit/6feb16a2392181917a9315926cd92a422021c446))
+* **toolchain:** upgrade shellcheck to 0.12.0 and fix POSIX cp flag ([d37ee40](https://github.com/snowdreamtech/template/commit/d37ee40fb91c12f4fad6d8d4d2ecc0ea053b3a6f))
+
 ## [0.19.1](https://github.com/snowdreamtech/template/compare/v0.19.0...v0.19.1) (2026-12-29)
 
 
