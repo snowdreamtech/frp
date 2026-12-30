@@ -23,6 +23,10 @@ node = "26.8.1"
 "npm:sort-package-json" = "4.2.1"
 "npm:stylelint" = "18.3.0"
 
+"github:aquasecurity/trivy" = "0.77.0"
+"github:anchore/syft" = "1.58.0"
+"github:goreleaser/goreleaser" = "2.20.7"
+"github:google/osv-scanner" = "2.8.1"
 [guard]
 enabled = true
 
