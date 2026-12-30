@@ -37,29 +37,43 @@ START_TIME=$(date +%s)
 
 log_info() {
   echo "${BLUE}ℹ $*${NC}"
-  [ -n "$LOG_FILE" ] && echo "INFO: $*" >>"$LOG_FILE" || true
+  if [ -n "$LOG_FILE" ]; then
+    echo "INFO: $*" >>"$LOG_FILE" || true
+  fi
 }
 log_success() {
   echo "${GREEN}✓ $*${NC}"
-  [ -n "$LOG_FILE" ] && echo "SUCCESS: $*" >>"$LOG_FILE" || true
+  if [ -n "$LOG_FILE" ]; then
+    echo "SUCCESS: $*" >>"$LOG_FILE" || true
+  fi
 }
 log_step() {
   echo "${GREEN}$*${NC}"
-  [ -n "$LOG_FILE" ] && echo "STEP: $*" >>"$LOG_FILE" || true
+  if [ -n "$LOG_FILE" ]; then
+    echo "STEP: $*" >>"$LOG_FILE" || true
+  fi
 }
 log_warning() {
   echo "${YELLOW}⚠ $*${NC}"
   WARNINGS=$((WARNINGS + 1))
-  [ -n "$LOG_FILE" ] && echo "WARN: $*" >>"$LOG_FILE" || true
+  if [ -n "$LOG_FILE" ]; then
+    echo "WARN: $*" >>"$LOG_FILE" || true
+  fi
 }
 log_error() {
   echo "${RED}✗ $*${NC}"
   ERRORS=$((ERRORS + 1))
-  [ -n "$LOG_FILE" ] && echo "ERROR: $*" >>"$LOG_FILE" || true
+  if [ -n "$LOG_FILE" ]; then
+    echo "ERROR: $*" >>"$LOG_FILE" || true
+  fi
 }
 log_detail() {
-  [ "$VERBOSE" -eq 1 ] && echo "${YELLOW}  $*${NC}" || true
-  [ -n "$LOG_FILE" ] && echo "DETAIL: $*" >>"$LOG_FILE" || true
+  if [ "$VERBOSE" -eq 1 ]; then
+    echo "${YELLOW}  $*${NC}"
+  fi
+  if [ -n "$LOG_FILE" ]; then
+    echo "DETAIL: $*" >>"$LOG_FILE" || true
+  fi
 }
 
 echo "${BLUE}=== Initializing Devcontainer ===${NC}"
@@ -90,7 +104,7 @@ HOST_HOME="${HOST_HOME:-/host-home}"
 
 # Copy .ssh if available from host (preserve permissions)
 if [ -d "$HOST_HOME/.ssh" ]; then
-  if cp -r "$HOST_HOME/.ssh" "$HOME/.ssh" 2>/dev/null; then
+  if cp -R "$HOST_HOME/.ssh" "$HOME/.ssh" 2>/dev/null; then
     chmod 700 "$HOME/.ssh"
     # Set correct permissions for SSH keys
     for key in "$HOME"/.ssh/id_* "$HOME"/.ssh/*_rsa "$HOME"/.ssh/*_ed25519 "$HOME"/.ssh/*_ecdsa; do
@@ -123,7 +137,7 @@ fi
 
 # Copy .gnupg if available from host (preserve permissions)
 if [ -d "$HOST_HOME/.gnupg" ]; then
-  if cp -r "$HOST_HOME/.gnupg" "$HOME/.gnupg" 2>/dev/null; then
+  if cp -R "$HOST_HOME/.gnupg" "$HOME/.gnupg" 2>/dev/null; then
     chmod 700 "$HOME/.gnupg"
     log_detail "Copied .gnupg from host"
   else

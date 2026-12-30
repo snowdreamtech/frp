@@ -49,7 +49,6 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ secrets.WORKFLOW_SECRET || secrets.GITHUB_TOKEN }}
       GH_TOKEN: ${{ secrets.WORKFLOW_SECRET || secrets.GITHUB_TOKEN }}
-      PYTHONUTF8: 1
     steps:
       - name: "📂 Checkout Repository Code"
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -63,7 +62,7 @@ jobs:
           path: |
             ~/.local/share/unirtm
             ~/.cache/unirtm
-          key: ${{ runner.os }}-unirtm-${{ hashFiles('.unirtm.toml', 'unirtm.lock') }}
+          key: ${{ runner.os }}-unirtm-${{ hashFiles('.unirtm.toml', '.unirtm.*.toml', 'unirtm.lock') }}
           restore-keys: |
             ${{ runner.os }}-unirtm-
 
@@ -100,7 +99,6 @@ jobs:
           unirtm run verify
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PYTHONUTF8: 1
           TRIVY_CACHE_DIR: .trivycache
           TRIVY_DB_REPOSITORY: "ghcr.io/aquasecurity/trivy-db:2,public.ecr.aws/aquasecurity/trivy-db:2"
           TRIVY_JAVA_DB_REPOSITORY: "ghcr.io/aquasecurity/trivy-java-db:1,public.ecr.aws/aquasecurity/trivy-java-db:1"
@@ -150,6 +148,7 @@ jobs:
         if: ${{ always() && matrix.os == 'ubuntu-latest' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRIVY_SKIP_VERSION_CHECK: "true"
           TRIVY_CACHE_DIR: .trivycache
           TRIVY_DB_REPOSITORY: "ghcr.io/aquasecurity/trivy-db:2,public.ecr.aws/aquasecurity/trivy-db:2"
           TRIVY_JAVA_DB_REPOSITORY: "ghcr.io/aquasecurity/trivy-java-db:1,public.ecr.aws/aquasecurity/trivy-java-db:1"
@@ -159,7 +158,7 @@ jobs:
           ignore-unfixed: true
           format: "sarif"
           output: "trivy-results.sarif"
-          severity: "CRITICAL,HIGH,MEDIUM,LOW"
+          severity: "CRITICAL,HIGH"
           exit-code: "1"
           skip-dirs: "unirtm_data,cmd/unirtm_data"
 

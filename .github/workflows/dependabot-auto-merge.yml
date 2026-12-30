@@ -36,9 +36,8 @@ jobs:
           github-token: "${{ secrets.GITHUB_TOKEN }}"
 
       - name: "✅ Approve PR (for Branch Protection)"
-        # Automatically approve ALL updates (patch, minor, and major)
-        # ⚠️  WARNING: Major updates may contain breaking changes
-        # Ensure your CI/CD pipeline has comprehensive tests
+        # Automatically approve patch and minor updates only; major updates require manual review.
+        if: ${{ !contains(steps.metadata.outputs.update-type, 'major') }}
         shell: sh
         env:
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
@@ -47,9 +46,8 @@ jobs:
           gh pr review --approve "$PR_URL"
 
       - name: "🚢 Enable Auto-Merge"
-        # Enable auto-merge for ALL updates (patch, minor, and major)
-        # ⚠️  WARNING: Major updates may contain breaking changes
-        # The PR will only merge if all CI checks pass
+        # Enable auto-merge for patch and minor updates only; major updates require manual review.
+        if: ${{ !contains(steps.metadata.outputs.update-type, 'major') }}
         shell: sh
         env:
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
@@ -63,8 +61,9 @@ jobs:
           echo "⏳ PR will merge automatically when all checks pass"
           echo "🔒 PR will be closed automatically after merge"
 
-      - name: "📝 Add Comment"
+      - name: "📝 Add Comment (Auto-Merge Enabled)"
         # Add informative comment about auto-merge status
+        if: ${{ !contains(steps.metadata.outputs.update-type, 'major') }}
         shell: sh
         env:
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
@@ -72,19 +71,27 @@ jobs:
           UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
           DEPENDENCY_NAMES: ${{ steps.metadata.outputs.dependency-names }}
         run: |
-          # Determine if this is a major update
-          _is_major=""
-          if echo "$UPDATE_TYPE" | grep -q "major"; then
-            _is_major="⚠️  **MAJOR UPDATE** - May contain breaking changes"
-          fi
-
           gh pr comment "$PR_URL" --body "🤖 **Auto-merge enabled**
 
           - ✅ PR approved automatically
-          - � Dependencies: \`$DEPENDENCY_NAMES\`
-          - �🔄 Update type: \`$UPDATE_TYPE\`
-          ${_is_major:+- $_is_major}
+          - 📦 Dependencies: \`$DEPENDENCY_NAMES\`
+          - 🔄 Update type: \`$UPDATE_TYPE\`
           - ⏳ Will merge when all checks pass
           - 🔒 Will close automatically after merge
 
           No manual action required. CI tests will validate the changes."
+
+      - name: "⚠️ Skip Auto-Merge for Major Updates"
+        if: ${{ contains(steps.metadata.outputs.update-type, 'major') }}
+        shell: sh
+        env:
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
+          DEPENDENCY_NAMES: ${{ steps.metadata.outputs.dependency-names }}
+        run: |
+          gh pr comment "$PR_URL" --body "⚠️ **Manual review required (Major update)**
+
+          - 📦 Dependencies: \`$DEPENDENCY_NAMES\`
+          - 🔄 Update type: \`$UPDATE_TYPE\`
+          - 🛑 Auto-approve and auto-merge skipped to prevent breaking changes."

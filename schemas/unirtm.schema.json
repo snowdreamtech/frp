@@ -32,6 +32,10 @@
                 "type": "string",
                 "description": "Tool version requirement"
               },
+              "alias": {
+                "type": "string",
+                "description": "Custom executable/command alias for this tool (e.g. 'shfmt' for 'github:mvdan/sh')"
+              },
               "backend": {
                 "type": "string",
                 "description": "Explicit backend to resolve this tool (e.g. 'aqua', 'asdf', 'github', 'npm')"
@@ -135,7 +139,11 @@
       "type": "object",
       "description": "Environment variables injected into subshells and tasks. Supports Jinja2/Pongo2 templating.",
       "additionalProperties": {
-        "oneOf": [{ "type": "string" }, { "type": "number" }, { "type": "boolean" }]
+        "oneOf": [
+          { "type": "string" },
+          { "type": "number" },
+          { "type": "boolean" }
+        ]
       }
     },
     "tasks": {
