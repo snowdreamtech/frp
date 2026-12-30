@@ -39,7 +39,7 @@ FROM ghcr.io/snowdreamtech/alpine:3.24.3
 
 # Build-time Configuration
 # x-release-please-start-version
-ARG VERSION="0.72.0"
+ARG VERSION="0.73.0"
 # x-release-please-end
 
 ARG BUILDTIME \

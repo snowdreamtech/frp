@@ -218,13 +218,13 @@ Images follow semantic versioning with the format: `{major}.{minor}.{patch}-{var
 
 Examples:
 
-- `snowdreamtech/frpc:0.72.0-debian` <!-- x-release-please-version -->
-- `snowdreamtech/frpc:0.72.0-alpine` <!-- x-release-please-version -->
-- `snowdreamtech/frpc:0.72.0-rocky` <!-- x-release-please-version -->
+- `snowdreamtech/frpc:0.73.0-debian` <!-- x-release-please-version -->
+- `snowdreamtech/frpc:0.73.0-alpine` <!-- x-release-please-version -->
+- `snowdreamtech/frpc:0.73.0-rocky` <!-- x-release-please-version -->
 
 This format allows:
 
-- **Full version pinning**: `0.72.0-debian` (exact version) <!-- x-release-please-version -->
+- **Full version pinning**: `0.73.0-debian` (exact version) <!-- x-release-please-version -->
 - **Variant latest tag**: `latest-debian` (tracks most recent release for Debian)
 - **Global latest tag**: `latest` (tracks most recent release, defaults to Debian)
 
