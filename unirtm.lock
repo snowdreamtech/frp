@@ -70,40 +70,40 @@ checksum = "sha256:1051f49cb22d5284f43425f72aad9cda63ca12ceb92e7caa06903490c82dc
 url = "https://github.com/aquasecurity/trivy/releases/download/v0.76.1/trivy_0.76.1_windows-64bit.zip"
 
 [[tools."github:cli/cli"]]
-version = "2.103.3"
+version = "2.108.0"
 backend = "github"
 
 [tools."github:cli/cli"."platforms.linux-amd64"]
-checksum = "sha256:4c806978ffce1cec70853302a56d70ac6da4f19bae7adca4e1a8ab00633dd91d"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_amd64.tar.gz"
+checksum = "sha256:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
 
 [tools."github:cli/cli"."platforms.linux-amd64-musl"]
-checksum = "sha256:4c806978ffce1cec70853302a56d70ac6da4f19bae7adca4e1a8ab00633dd91d"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_amd64.tar.gz"
+checksum = "sha256:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
 
 [tools."github:cli/cli"."platforms.linux-arm64"]
-checksum = "sha256:ee32df2323c8847f5fac6cb6b4b69ca75828e9329a8f22f677021f7b3306ce63"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_arm64.tar.gz"
+checksum = "sha256:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
 
 [tools."github:cli/cli"."platforms.linux-arm64-musl"]
-checksum = "sha256:ee32df2323c8847f5fac6cb6b4b69ca75828e9329a8f22f677021f7b3306ce63"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_arm64.tar.gz"
+checksum = "sha256:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
 
 [tools."github:cli/cli"."platforms.macos-amd64"]
-checksum = "sha256:a2f86418f4350ae6e9ec60d5000bdf7665728436946a97fc27fe50e6ae752682"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_amd64.zip"
+checksum = "sha256:6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip"
 
 [tools."github:cli/cli"."platforms.macos-arm64"]
-checksum = "sha256:d700207eae9ae98fe2b89535c2c087c07823d4628c56364695a5a07ef311c062"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_arm64.zip"
+checksum = "sha256:1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
 
 [tools."github:cli/cli"."platforms.windows-amd64"]
-checksum = "sha256:98d0cfa794721665d7973dd728c78aff7bd836d58f10f6d7a03568eccb0a22e0"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_windows_amd64.zip"
+checksum = "sha256:fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip"
 
 [tools."github:cli/cli"."platforms.windows-arm64"]
-checksum = "sha256:197211c98687d7770ac331fe8a3b6c198c389108c1536cdbedf659fe4703e484"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_windows_arm64.zip"
+checksum = "sha256:b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_arm64.zip"
 
 [[tools."github:gitleaks/gitleaks"]]
 version = "8.30.1"
@@ -239,32 +239,32 @@ url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellche
 url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.zip"
 
 [[tools."github:mvdan/sh"]]
-version = "3.14.1"
+version = "3.15.0"
 backend = "github"
 
 [tools."github:mvdan/sh"."platforms.linux-amd64"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64"
 
 [tools."github:mvdan/sh"."platforms.linux-amd64-musl"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64"
 
 [tools."github:mvdan/sh"."platforms.linux-arm64"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64"
 
 [tools."github:mvdan/sh"."platforms.linux-arm64-musl"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64"
 
 [tools."github:mvdan/sh"."platforms.macos-amd64"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_amd64"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_amd64"
 
 [tools."github:mvdan/sh"."platforms.macos-arm64"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_arm64"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_arm64"
 
 [tools."github:mvdan/sh"."platforms.windows-amd64"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_windows_amd64.exe"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe"
 
 [tools."github:mvdan/sh"."platforms.windows-arm64"]
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_windows_amd64.exe"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe"
 
 [[tools."github:rhysd/actionlint"]]
 version = "1.7.12"
@@ -387,7 +387,7 @@ backend = "npm"
 [tools."npm:@taplo/cli"."platforms.windows-arm64"]
 
 [[tools."npm:eslint"]]
-version = "10.14.0"
+version = "10.17.0"
 backend = "npm"
 
 [tools."npm:eslint"."platforms.linux-amd64"]
@@ -407,7 +407,7 @@ backend = "npm"
 [tools."npm:eslint"."platforms.windows-arm64"]
 
 [[tools."npm:prettier"]]
-version = "3.9.10"
+version = "3.10.3"
 backend = "npm"
 
 [tools."npm:prettier"."platforms.linux-amd64"]
@@ -427,7 +427,7 @@ backend = "npm"
 [tools."npm:prettier"."platforms.windows-arm64"]
 
 [[tools."npm:sort-package-json"]]
-version = "4.1.0"
+version = "4.2.1"
 backend = "npm"
 
 [tools."npm:sort-package-json"."platforms.linux-amd64"]
@@ -447,7 +447,7 @@ backend = "npm"
 [tools."npm:sort-package-json"."platforms.windows-arm64"]
 
 [[tools."npm:stylelint"]]
-version = "18.0.0"
+version = "18.3.0"
 backend = "npm"
 
 [tools."npm:stylelint"."platforms.linux-amd64"]

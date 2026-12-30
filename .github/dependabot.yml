@@ -21,7 +21,8 @@ updates:
           - "minor"
           - "major"
     schedule:
-      interval: "monthly"
+      interval: "weekly"
+      day: "monday"
     cooldown:
       default-days: 7
     commit-message:
@@ -44,7 +45,8 @@ updates:
           - "minor"
           - "major"
     schedule:
-      interval: "monthly"
+      interval: "weekly"
+      day: "monday"
     cooldown:
       default-days: 7
     commit-message:
@@ -67,7 +69,8 @@ updates:
           - "minor"
           - "major"
     schedule:
-      interval: "monthly"
+      interval: "weekly"
+      day: "monday"
     cooldown:
       default-days: 7
     commit-message:
