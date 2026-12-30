@@ -12,7 +12,7 @@ All images use the format:
 Where `TAG` follows these patterns:
 
 - **Variant-specific tags**: `latest-variant`, `nightly-variant`, `<version>-variant` (e.g., `latest-alpine`, `nightly-rocky`, `0.73.0-debian`)
-- **Default tags** (Debian only): `latest`, `nightly`
+- **Default tags** (Debian only): `latest`, `nightly`, `<version>` (e.g., `0.73.0`)
 
 ## Supported Registries
 
