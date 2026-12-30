@@ -1,5 +1,5 @@
 {
-  "docker/alpine": "0.72.0",
-  "docker/debian": "0.72.0",
-  "docker/rocky": "0.72.0"
+  "docker/alpine": "0.73.0",
+  "docker/debian": "0.73.0",
+  "docker/rocky": "0.73.0"
 }

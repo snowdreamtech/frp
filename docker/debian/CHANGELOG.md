@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.73.0](https://github.com/snowdreamtech/frp/compare/debian-v0.72.0...debian-v0.73.0) (2026-12-30)
+
+
+### 🚀 Features
+
+* align with base dev template and retain frp docker configs ([59654a5](https://github.com/snowdreamtech/frp/commit/59654a5890e27cf0dbeba54e379197333376e7fe))
+* initial release of snowdreamtech base docker images powered by unirtm ([25f55c8](https://github.com/snowdreamtech/frp/commit/25f55c84e8fba977d226739e9871d61e1428fdeb))
+* upgrade frp version to 0.72.0 ([9536d19](https://github.com/snowdreamtech/frp/commit/9536d19a43dce1b986c0c5cfc24dc5956d272360))
+* upgrade frp version to 0.73.0 ([6b9e099](https://github.com/snowdreamtech/frp/commit/6b9e099d2d7cdc7644c2afd69d7559d85f9572b9))
+
+
+### ♻️ Miscellaneous Chores
+
+* release main ([81f67ce](https://github.com/snowdreamtech/frp/commit/81f67cebbabb8588af79633f735005ee3037e8c2))
+* release main ([74ecd76](https://github.com/snowdreamtech/frp/commit/74ecd762eb5f4dbfa3914d48614830121178a44a))
+* release main ([a2cafdc](https://github.com/snowdreamtech/frp/commit/a2cafdc012ed85559e0239e6333af767a878eff8))
+* **release:** deduplicate CHANGELOG headers ([90ec353](https://github.com/snowdreamtech/frp/commit/90ec353b5b8ebe60735df1607cfcb9bbbeb2d367))
+* **release:** deduplicate CHANGELOG headers ([ec1c2ef](https://github.com/snowdreamtech/frp/commit/ec1c2ef80d3e6af152487494cd1727eaf502214b))
+
 ## [0.72.0](https://github.com/snowdreamtech/frp/compare/debian-v0.71.1...debian-v0.72.0) (2026-11-05)
 
 
