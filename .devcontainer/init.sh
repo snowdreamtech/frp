@@ -104,7 +104,7 @@ HOST_HOME="${HOST_HOME:-/host-home}"
 
 # Copy .ssh if available from host (preserve permissions)
 if [ -d "$HOST_HOME/.ssh" ]; then
-  if cp -r "$HOST_HOME/.ssh" "$HOME/.ssh" 2>/dev/null; then
+  if cp -R "$HOST_HOME/.ssh" "$HOME/.ssh" 2>/dev/null; then
     chmod 700 "$HOME/.ssh"
     # Set correct permissions for SSH keys
     for key in "$HOME"/.ssh/id_* "$HOME"/.ssh/*_rsa "$HOME"/.ssh/*_ed25519 "$HOME"/.ssh/*_ecdsa; do
@@ -137,7 +137,7 @@ fi
 
 # Copy .gnupg if available from host (preserve permissions)
 if [ -d "$HOST_HOME/.gnupg" ]; then
-  if cp -r "$HOST_HOME/.gnupg" "$HOME/.gnupg" 2>/dev/null; then
+  if cp -R "$HOST_HOME/.gnupg" "$HOME/.gnupg" 2>/dev/null; then
     chmod 700 "$HOME/.gnupg"
     log_detail "Copied .gnupg from host"
   else

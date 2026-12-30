@@ -12,7 +12,7 @@ UNIRTM_HOOK_ALLOW_MISSING = "1"
 [tools]
 "github:cli/cli" = "2.103.3"
 "github:gitleaks/gitleaks" = "8.30.1"
-"github:koalaman/shellcheck" = "0.11.0"
+"github:koalaman/shellcheck" = "0.12.0"
 "github:mvdan/sh" = { version = "3.14.1", alias = "shfmt" }
 "github:rhysd/actionlint" = "1.7.12"
 "github:zizmorcore/zizmor" = "1.31.1"
